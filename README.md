@@ -7,7 +7,7 @@ DLSS 帧生成，`dlssg_sm86` 的 SM75 / SM86 内核会在本机跑起来。
 - **交付物只有一个 exe**：注入插件与内核由启动器在「下载插件」时下载、校验、打补丁、安装。
 - **源码不公开**：本仓库只发布编译好的二进制与使用说明。
 
-当前版本 **v0.0.4**。
+当前版本 **v0.0.5**。界面支持简体中文 / 繁體中文 / 日本語 / 한국어 / English，启动器可自查更新，下载源可选。
 
 ---
 
@@ -15,17 +15,17 @@ DLSS 帧生成，`dlssg_sm86` 的 SM75 / SM86 内核会在本机跑起来。
 
 | 文件 | 大小 | SHA-256 |
 |---|---|---|
-| [ZzzDlssgLauncher-0.0.4-win64.zip](https://github.com/2TimesMeta/ZZZ_DLSS_Launcher_Release/releases/download/v0.0.4/ZzzDlssgLauncher-0.0.4-win64.zip) | 319,318 字节 | `95974211d6a7aa753109bfa1a7e4c3f032f59de8637965262c4bdc00029a13df` |
+| [ZzzDlssgLauncher-0.0.5-win64.zip](https://github.com/2TimesMeta/ZZZ_DLSS_Launcher_Release/releases/download/v0.0.5/ZzzDlssgLauncher-0.0.5-win64.zip) | 374,043 字节 | `3d9667e0469f617b7681c27567c3b3238aa840348970d692c7576ec880ba6c24` |
 
-压缩包内**只有** `ZzzDlssgLauncher.exe`（658,232 字节，SHA-256
-`713e478b6806b2f5a28141f50272332c79658c3cee12198021c53424702ba296`）。
+压缩包内**只有** `ZzzDlssgLauncher.exe`（805,176 字节，SHA-256
+`e9e6e21ce6ac334554177c2c7f4b8f8fa6ab2a74c83b741bcac2d70e3d6cab83`）。
 
 发布页：<https://github.com/2TimesMeta/ZZZ_DLSS_Launcher_Release/releases/latest>
 
 下载后建议核对哈希（PowerShell）：
 
 ```powershell
-Get-FileHash .\ZzzDlssgLauncher-0.0.4-win64.zip -Algorithm SHA256
+Get-FileHash .\ZzzDlssgLauncher-0.0.5-win64.zip -Algorithm SHA256
 ```
 
 ## 系统要求
